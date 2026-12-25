@@ -15,8 +15,6 @@
 
 I'm a final-year Computer Engineering student at the University of Ilorin (expected 2027), building production-grade Android applications with Kotlin, Jetpack Compose, and clean MVVM architecture. Currently working on **FieldCRM**, a loan origination and field agent management system for a microfinance bank — spanning a FastAPI web app and a Kotlin/Jetpack Compose Android client.
 
-I lead a 5-person engineering team at **ATC Ilorin** and teach mobile development fundamentals to 1,000+ students through the **Cowrywise x Unilorin** skill track.
-
 - 🔭 Currently building: **FieldCRM** — a full field-agent CRM and loan origination system
 - 🌱 Currently exploring: **Kotlin Multiplatform (KMP)** for cross-platform mobile development
 - 👯 Open to collaborating on: Android/Kotlin projects and open-source mobile tooling
